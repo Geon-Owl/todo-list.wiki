@@ -31,15 +31,16 @@
 ex) add: Add test data 
 
 ### 커밋 타입
-
-Feat 새 기능 추가
-Fix 버그 수정
-Design CSS 등 디자인 변경
-Style 코드 포맷 변경, 세미 콜론 누락, 코드 수정이 없는 경우
-Refactor 리팩토링
-Comment 주석 추가 및 변경
-Docs 문서 수정
-Test 테스트 추가, 테스트 리팩토링
-Chore 빌드 테스트 업데이트, 패키지 매니저를 설정(프로덕션 코드 변경 X)
-Rename 파일, 수정 수정하거나 옮기는 작업
-Remove 파일 삭제
+|타입|설명|
+|--|--|
+|Feat|새 기능 추가|
+|Fix| 버그 수정|
+|Design| CSS 등 디자인 변경|
+|Style| 코드 포맷 변경, 세미 콜론 누락, 코드 수정이 없는 경우|
+|Refactor| 리팩토링|
+|Comment| 주석 추가 및 변경|
+|Docs| 문서 수정|
+|Test| 테스트 추가, 테스트 리팩토링|
+|Chore| 빌드 테스트 업데이트, 패키지 매니저를 설정(프로덕션 코드 변경 X)|
+|Rename| 파일, 수정 수정하거나 옮기는 작업|
+|Remove| 파일 삭제|

@@ -20,7 +20,7 @@
 - dev
 - Geon
 - Owl
-- feature/{issue-number}-{feature-name} ex) feature/1-Readme작성
+- {issue-number}-{issue-name} // GitHub 브랜치 자동완성 사용
 
 [[GitHub] Git 브랜치의 종류 및 사용법 (5가지) - Heee's Development Blog](https://gmlwjd9405.github.io/2018/05/11/types-of-git-branch.html)
 
